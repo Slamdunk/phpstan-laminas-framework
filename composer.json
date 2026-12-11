@@ -22,7 +22,7 @@
         "phpstan/phpstan": "^2.4.0"
     },
     "require-dev": {
-        "laminas/laminas-filter": "^2.43.0",
+        "laminas/laminas-filter": "^2.43.1",
         "laminas/laminas-form": "^3.25.0",
         "laminas/laminas-hydrator": "^4.19.0",
         "laminas/laminas-i18n": "^2.33.0",
@@ -31,7 +31,7 @@
         "laminas/laminas-paginator": "^2.22.0",
         "laminas/laminas-validator": "^2.65.0",
         "phpstan/phpstan-deprecation-rules": "^2.0.7",
-        "phpstan/phpstan-phpunit": "^2.1.10",
+        "phpstan/phpstan-phpunit": "^2.1.11",
         "phpunit/phpunit": "^11.5.58",
         "slam/php-cs-fixer-extensions": "^3.16.0"
     },
