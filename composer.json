@@ -19,7 +19,7 @@
     ],
     "require": {
         "php": "~8.5.0 || ~8.6.0",
-        "phpstan/phpstan": "^2.4.0"
+        "phpstan/phpstan": "^2.4.1"
     },
     "require-dev": {
         "laminas/laminas-filter": "^2.43.1",
